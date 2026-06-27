@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arlyandi, S.Kom. - ThemeZaa Single Page Resume (Version 4)</title>
+    
+    <!-- Google Fonts: Oswald & Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet for Version 4 -->
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div id="container" class="container">
+        
+        <!-- LEFT FIXED NAVIGATION SIDEBAR (ThemeZaa Menu) -->
+        <aside class="menu no-print" id="menu">
+            <div class="logo">
+                <img src="avatar.png" alt="Arlyandi S.Kom." class="profile-img">
+                <span class="logo-name">Arlyandi</span>
+            </div>
+            
+            <!-- Mobile Toggle Link -->
+            <button class="menu-toggle-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Navigation Links -->
+            <nav id="navigation" class="nav-menu">
+                <a href="#intro" class="nav-link active"><span data-i18n="nav_home">Home</span></a>
+                <a href="#about" class="nav-link"><span data-i18n="tab_about">About</span></a>
+                <a href="#experience" class="nav-link"><span data-i18n="tab_exp">Experience</span></a>
+                <a href="#projects" class="nav-link"><span data-i18n="sec_projects_title">Projects</span></a>
+                <a href="#skills" class="nav-link"><span data-i18n="sec_skills_title">Skills</span></a>
+                <a href="#trainings" class="nav-link"><span data-i18n="tab_trainings_btn">Trainings</span></a>
+            </nav>
+            
+            <!-- Controls Group inside Sidebar -->
+            <div class="sidebar-controls">
+                <!-- Language Switcher -->
+                <div class="language-switcher">
+                    <button class="btn-lang active" data-lang="en">EN</button>
+                    <button class="btn-lang" data-lang="id">ID</button>
+                </div>
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="btn btn-secondary btn-sm" aria-label="Toggle Dark/Light Mode">
+                    <svg class="icon-inline sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+                    <svg class="icon-inline moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                    <span data-i18n="btn_theme">Theme</span>
+                </button>
+                <!-- Print Button -->
+                <button id="print-btn" class="btn btn-primary btn-sm">
+                    <svg class="icon-inline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                    <span data-i18n="btn_print">Print PDF</span>
+                </button>
+                
+
+            </div>
+            
+            <!-- Social Icons & Copyright -->
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/arlyandi-aa5881387" target="_blank" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="https://instagram.com/urban.stinglessbee.batam" target="_blank" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"></path></svg>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 Arlyandi.<br>All Rights Reserved.
+            </div>
+        </aside>
+        
+        <!-- RIGHT SCROLLABLE CONTENT WRAPPER -->
+        <div class="content-scroller">
+            <div class="content-wrapper">
+                
+                <!-- SECTION 1: INTRODUCTION -->
+                <article class="content intro-section" id="intro">
+                    <div class="intro-inner">
+                        <span class="greeting" data-i18n="intro_greeting">Hello, I'm</span>
+                        <h1 class="intro-name">Arlyandi, S.Kom.</h1>
+                        <div class="intro-divider"></div>
+                        <span class="intro-title" data-i18n="profile_title">Regional Financing Compliance & Legal Administration Officer</span>
+                        <p class="intro-company">Bank Syariah Indonesia (BSI)</p>
+                    </div>
+                    <img src="avatar.png" alt="Arlyandi S.Kom." class="print-only-profile">
+                </article>
+                
+                <!-- SECTION 2: ABOUT -->
+                <article class="content about-section section-white" id="about">
+                    <div class="inner">
+                        <h2 class="section-title" data-i18n="tab_about">About</h2>
+                        <div class="title-divider"></div>
+                        
+                        <div class="about-grid">
+                            <div class="about-details">
+                                <ul>
+                                    <li><strong data-i18n="lbl_name">Name</strong>: Arlyandi, S.Kom.</li>
+                                    <li><strong data-i18n="lbl_phone">Phone</strong>: +62 813-9745-4685</li>
+                                    <li><strong>Email (Gmail)</strong>: <a href="mailto:a12lyandi@gmail.com">a12lyandi@gmail.com</a></li>
+                                    <li><strong>Email (BSI)</strong>: <a href="mailto:arlyandi@bankbsi.co.id">arlyandi@bankbsi.co.id</a></li>
+                                    <li><strong data-i18n="lbl_location">Location</strong>: Batam, Kepulauan Riau, Indonesia</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="about-profile">
+                                <h3 data-i18n="sec_summary_title">Professional Profile</h3>
+                                <p data-i18n="summary_text_1">A highly dedicated and detail-oriented sharia banking professional with over 15 years of progressive experience within Bank Syariah Indonesia (BSI), specializing in Sharia Financing Operations, Compliance, Risk Management, and Legal Administration.</p>
+                                <p data-i18n="summary_text_2" style="margin-top:10px;">Combines a strong academic foundation in Computer Science (S.Kom.) with deep practical expertise in document custody, sharia compliance, credit analysis (C1-C3, B1-B2 limit authorities), and regulatory risk mitigation.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Education & Awards in Cards -->
+                        <div class="about-cards margin-top40">
+                            <div class="sub-card">
+                                <h4 data-i18n="sec_education_title">Education</h4>
+                                <div class="sub-card-content">
+                                    <h5 class="sub-card-title" data-i18n="edu_degree">Bachelor of Computer Science (S.Kom.) in Informatics</h5>
+                                    <p class="sub-card-subtitle">STMIK IBBI, Medan (2003 - 2008)</p>
+                                    <p class="sub-card-desc" data-i18n="edu_details_split">GPA: 3.07/4.00. Specialized in Information Systems, Database Administration, and Network Systems.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="sub-card">
+                                <h4 data-i18n="sec_awards_title">Awards</h4>
+                                <div class="sub-card-content">
+                                    <h5 class="sub-card-title" data-i18n="award_name">Umroh BSI 2022 Award</h5>
+                                    <p class="sub-card-subtitle" data-i18n="award_date">Awarded January 2023</p>
+                                    <p class="sub-card-desc" data-i18n="award_desc">Awarded fully sponsored Umroh trip by Bank Syariah Indonesia leadership for exceptional service and performance excellence in 2022.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Interests & Hobbies -->
+                        <div class="interests-block margin-top40">
+                            <h4 data-i18n="sec_hobbies_title">Interests & Hobbies</h4>
+                            <div class="interests-tags">
+                                <span class="tag">🌿 <span data-i18n="hobby_content_1">Urban Gardening</span></span>
+                                <span class="tag">🐝 <span data-i18n="hobby_content_2">Urban Beekeeping</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- SECTION 3: EXPERIENCE -->
+                <article class="content experience-section section-gray" id="experience">
+                    <div class="inner">
+                        <h2 class="section-title" data-i18n="tab_exp">Experience</h2>
+                        <div class="title-divider"></div>
+                        
+                        <div class="timeline-zaa" id="timeline-container">
+                            <!-- Populated dynamically via app4.js -->
+                        </div>
+                        
+                        <button id="toggle-history-depth" class="btn btn-secondary btn-sm no-print" style="margin-top: 25px;" data-i18n="toggle_milestones">
+                            Show All Milestones
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- SECTION 4: PROJECTS -->
+                <article class="content projects-section section-white" id="projects">
+                    <div class="inner">
+                        <h2 class="section-title" data-i18n="sec_projects_title">Projects</h2>
+                        <div class="title-divider"></div>
+                        
+                        <div class="projects-list">
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name" data-i18n="project_title_1">DocTrack+ (Document Tracking)</h3>
+                                    <span class="project-period">2025 - Present</span>
+                                </div>
+                                <p class="project-description" data-i18n="project_desc_1">Developed and implemented a sharia financing document tracking system deployed across 7 Jakarta Regions, serving over 1,000 active users. Integrates with Microsoft Power Apps & Power Automate to trigger automated progress notifications, keeping stakeholders updated in real time.</p>
+                            </div>
+                            
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name" data-i18n="project_title_2">Pipeline Tracking</h3>
+                                    <span class="project-period">2025 - Present</span>
+                                </div>
+                                <p class="project-description" data-i18n="project_desc_2">An end-to-end monitoring system used across 7 Jakarta Regions with 1,500+ active users. Built with Power Apps & Power Automate to track and monitor the sharia financing pipeline process from initial application to final completion.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- SECTION 5: SKILLS -->
+                <article class="content skills-section section-gray" id="skills">
+                    <div class="inner">
+                        <h2 class="section-title" data-i18n="sec_skills_title">Skills</h2>
+                        <div class="title-divider"></div>
+                        
+                        <!-- Circular Skills representation from ThemeZaa template -->
+                        <div class="skills-circles">
+                            <!-- Compliance & Legal -->
+                            <div class="circle-skill-item">
+                                <div class="circle-progress" data-percent="92">
+                                    <svg viewBox="0 0 100 100">
+                                        <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                                        <circle cx="50" cy="50" r="45" class="circle-fill" style="stroke-dasharray: 283; stroke-dashoffset: 22.6;"></circle>
+                                    </svg>
+                                    <div class="circle-percent">92%</div>
+                                </div>
+                                <h4 data-i18n="skill_cat_1">Compliance & Legal</h4>
+                                <p data-i18n="skill_desc_1">Legal drafting, Risk assessment, PDP</p>
+                            </div>
+                            <!-- Sharia Financing Ops -->
+                            <div class="circle-skill-item">
+                                <div class="circle-progress" data-percent="95">
+                                    <svg viewBox="0 0 100 100">
+                                        <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                                        <circle cx="50" cy="50" r="45" class="circle-fill" style="stroke-dasharray: 283; stroke-dashoffset: 14.15;"></circle>
+                                    </svg>
+                                    <div class="circle-percent">95%</div>
+                                </div>
+                                <h4 data-i18n="skill_cat_2">Sharia Financing Ops</h4>
+                                <p data-i18n="skill_desc_2">Credit Analysis, Limits, Document Custody</p>
+                            </div>
+                            <!-- IT & Digital Banking -->
+                            <div class="circle-skill-item">
+                                <div class="circle-progress" data-percent="85">
+                                    <svg viewBox="0 0 100 100">
+                                        <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                                        <circle cx="50" cy="50" r="45" class="circle-fill" style="stroke-dasharray: 283; stroke-dashoffset: 42.45;"></circle>
+                                    </svg>
+                                    <div class="circle-percent">85%</div>
+                                </div>
+                                <h4 data-i18n="skill_cat_3">IT & Digital Banking</h4>
+                                <p data-i18n="skill_desc_3">Network Admin, Cyber security, BYOND</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Detailed Skills List -->
+                        <div class="detailed-skills margin-top50">
+                            <h3 data-i18n="sec_skills_title">Competencies</h3>
+                            <div class="skills-tags">
+                                <span class="tag" data-i18n="skill_tag_legal_1">Legal Drafting</span>
+                                <span class="tag" data-i18n="skill_tag_legal_2">Risk Assessment</span>
+                                <span class="tag" data-i18n="skill_tag_legal_3">Regulatory Compliance</span>
+                                <span class="tag">APU-PPT (AML/CFT)</span>
+                                <span class="tag" data-i18n="skill_tag_legal_4">CDD & EDD Processes</span>
+                                <span class="tag" data-i18n="skill_tag_legal_5">PDP (Data Protection)</span>
+                                <span class="tag" data-i18n="skill_tag_ops_1">Credit Analysis (C1-C3)</span>
+                                <span class="tag" data-i18n="skill_tag_ops_2">Limit Authorities (B1-B2)</span>
+                                <span class="tag" data-i18n="skill_tag_ops_3">Document Custody</span>
+                                <span class="tag" data-i18n="skill_tag_ops_4">Disbursement Controls</span>
+                                <span class="tag">Fiqh Muamalah</span>
+                                <span class="tag" data-i18n="skill_tag_it_1">Network Administration</span>
+                                <span class="tag" data-i18n="skill_tag_it_2">IT Coordination</span>
+                                <span class="tag" data-i18n="skill_tag_it_3">Cyber Security Awareness</span>
+                                <span class="tag">BSI BYOND Platform</span>
+                                <span class="tag">Microsoft Office (8/10)</span>
+                                <span class="tag">Microsoft 365 Power Apps (7/10)</span>
+                                <span class="tag">Microsoft 365 Power Automate (7/10)</span>
+                                <span class="tag">Microsoft 365 Power BI (7/10)</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Language Skills Progress Bars from ThemeZaa template -->
+                        <div class="languages-progress margin-top50">
+                            <h3 data-i18n="skill_cat_4">Language Skills</h3>
+                            
+                            <div class="progressbar-main margin-top30">
+                                <div class="progress-bar-description">Bahasa Indonesia (Native)</div>
+                                <div class="progress">
+                                    <div class="progress-value" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="progressbar-main margin-top20">
+                                <div class="progress-bar-description">English (Excellent Proficiency)</div>
+                                <div class="progress">
+                                    <div class="progress-value" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- SECTION 6: TRAININGS -->
+                <article class="content trainings-section section-white" id="trainings">
+                    <div class="inner">
+                        <h2 class="section-title" data-i18n="sec_trainings_title">Trainings</h2>
+                        <div class="title-divider"></div>
+                        <p class="section-subtitle no-print" data-i18n="sec_trainings_subtitle">Search and filter Arlyandi's extensive training records (80+ courses):</p>
+                        
+                        <!-- Training Controls -->
+                        <div class="training-controls no-print">
+                            <div class="search-box">
+                                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input type="text" id="training-search" data-i18n-placeholder="search_placeholder" placeholder="Search trainings...">
+                            </div>
+                            <div class="filter-tabs">
+                                <button class="filter-tab active" data-filter="all" data-i18n="tab_all">All</button>
+                                <button class="filter-tab" data-filter="legal" data-i18n="tab_legal">Legal</button>
+                                <button class="filter-tab" data-filter="risk" data-i18n="tab_risk">Risk</button>
+                                <button class="filter-tab" data-filter="financing" data-i18n="tab_financing">Financing</button>
+                                <button class="filter-tab" data-filter="digital" data-i18n="tab_digital">IT & Digital</button>
+                                <button class="filter-tab" data-filter="soft" data-i18n="tab_soft">Soft Skills</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Training List container -->
+                        <div class="training-list" id="training-list-el">
+                            <!-- Populated dynamically via app4.js -->
+                        </div>
+                        
+                        <!-- Empty State message -->
+                        <div class="training-empty hidden" id="training-empty-el" data-i18n="training_empty">
+                            No matching training records found.
+                        </div>
+                    </div>
+                </article>
+                
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- App Script -->
+    <script src="app4.js"></script>
+</body>
+</html>
